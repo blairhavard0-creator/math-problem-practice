@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Blair's Game Hub</title>
+    <style>
+        body {
+            background: #121212;
+            color: white;
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+
+        a {
+            color: #00d4ff;
+            font-size: 20px;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <h1>Blair's Game Hub</h1>
+
+    <p><a href="games/game1/index.html">Play Game 1</a></p>
+</body>
+</html>

@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Snake</title>
+</head>
+<body>
+    <h1>Snake Coming Soon!</h1>
+
+    <a href="/">Back Home</a>
+</body>
+</html>
